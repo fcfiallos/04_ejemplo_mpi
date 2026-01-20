@@ -1,0 +1,11 @@
+{
+	"Configs" : 
+	[
+		"Debug"
+	],
+	"InstallScripts" : 
+	[
+		"C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

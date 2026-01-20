@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\ejemploMPI.dir\\Debug\\main.cpp.obj -c C:\\tools\\ProgramacionParalela\\04_ejemplo_mpi\\main.cpp",
+  "file": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/main.cpp",
+  "output": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/ejemploMPI.dir/Debug/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\ejemploMPI.dir\\Release\\main.cpp.obj -c C:\\tools\\ProgramacionParalela\\04_ejemplo_mpi\\main.cpp",
+  "file": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/main.cpp",
+  "output": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/ejemploMPI.dir/Release/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\ejemploMPI.dir\\RelWithDebInfo\\main.cpp.obj -c C:\\tools\\ProgramacionParalela\\04_ejemplo_mpi\\main.cpp",
+  "file": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/main.cpp",
+  "output": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/ejemploMPI.dir/RelWithDebInfo/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\matrices_mult.dir\\Debug\\matrices_mult.cpp.obj -c C:\\tools\\ProgramacionParalela\\04_ejemplo_mpi\\matrices_mult.cpp",
+  "file": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/matrices_mult.cpp",
+  "output": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/matrices_mult.dir/Debug/matrices_mult.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\matrices_mult.dir\\Release\\matrices_mult.cpp.obj -c C:\\tools\\ProgramacionParalela\\04_ejemplo_mpi\\matrices_mult.cpp",
+  "file": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/matrices_mult.cpp",
+  "output": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/matrices_mult.dir/Release/matrices_mult.cpp.obj"
+},
+{
+  "directory": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\matrices_mult.dir\\RelWithDebInfo\\matrices_mult.cpp.obj -c C:\\tools\\ProgramacionParalela\\04_ejemplo_mpi\\matrices_mult.cpp",
+  "file": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/matrices_mult.cpp",
+  "output": "C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/matrices_mult.dir/RelWithDebInfo/matrices_mult.cpp.obj"
+}
+]
