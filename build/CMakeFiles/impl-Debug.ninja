@@ -43,7 +43,7 @@ include CMakeFiles/common.ninja
 
 build cmake_object_order_depends_target_ejemploMPI_DEBUG: phony || .
 
-build CMakeFiles/ejemploMPI.dir/Debug/main.cpp.obj: CXX_COMPILER__ejemploMPI_unscanned_Debug C$:/tools/ProgramacionParalela/04_ejemplo_mpi/main.cpp || cmake_object_order_depends_target_ejemploMPI_DEBUG
+build CMakeFiles/ejemploMPI.dir/Debug/main.cpp.obj: CXX_COMPILER__ejemploMPI_unscanned_Debug C$:/tools/Proyectos/04_ejemplo_mpi/main.cpp || cmake_object_order_depends_target_ejemploMPI_DEBUG
   CONFIG = Debug
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Debug\"
   DEP_FILE = CMakeFiles\ejemploMPI.dir\Debug\main.cpp.obj.d
@@ -51,8 +51,6 @@ build CMakeFiles/ejemploMPI.dir/Debug/main.cpp.obj: CXX_COMPILER__ejemploMPI_uns
   INCLUDES = -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
   OBJECT_DIR = CMakeFiles\ejemploMPI.dir\Debug
   OBJECT_FILE_DIR = CMakeFiles\ejemploMPI.dir\Debug
-  TARGET_COMPILE_PDB = CMakeFiles\ejemploMPI.dir\Debug\
-  TARGET_PDB = Debug\ejemploMPI.pdb
 
 
 # =============================================================================
@@ -67,12 +65,11 @@ build Debug/ejemploMPI.exe: CXX_EXECUTABLE_LINKER__ejemploMPI_Debug CMakeFiles/e
   FLAGS = -g
   LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/debug/lib/libfmtd.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\ejemploMPI.dir\Debug
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\ProgramacionParalela\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/Debug/ejemploMPI.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/debug/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/04_ejemplo_mpi/build/Debug/ejemploMPI.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/debug/bin -OutVariable out"
   PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\ejemploMPI.dir\Debug\
   TARGET_FILE = Debug\ejemploMPI.exe
   TARGET_IMPLIB = Debug\libejemploMPI.dll.a
-  TARGET_PDB = Debug\ejemploMPI.pdb
+  TARGET_PDB = ejemploMPI.exe.dbg
 
 # =============================================================================
 # Object build statements for EXECUTABLE target matrices_mult
@@ -83,7 +80,7 @@ build Debug/ejemploMPI.exe: CXX_EXECUTABLE_LINKER__ejemploMPI_Debug CMakeFiles/e
 
 build cmake_object_order_depends_target_matrices_mult_DEBUG: phony || .
 
-build CMakeFiles/matrices_mult.dir/Debug/matrices_mult.cpp.obj: CXX_COMPILER__matrices_mult_unscanned_Debug C$:/tools/ProgramacionParalela/04_ejemplo_mpi/matrices_mult.cpp || cmake_object_order_depends_target_matrices_mult_DEBUG
+build CMakeFiles/matrices_mult.dir/Debug/matrices_mult.cpp.obj: CXX_COMPILER__matrices_mult_unscanned_Debug C$:/tools/Proyectos/04_ejemplo_mpi/matrices_mult.cpp || cmake_object_order_depends_target_matrices_mult_DEBUG
   CONFIG = Debug
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Debug\"
   DEP_FILE = CMakeFiles\matrices_mult.dir\Debug\matrices_mult.cpp.obj.d
@@ -91,8 +88,6 @@ build CMakeFiles/matrices_mult.dir/Debug/matrices_mult.cpp.obj: CXX_COMPILER__ma
   INCLUDES = -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
   OBJECT_DIR = CMakeFiles\matrices_mult.dir\Debug
   OBJECT_FILE_DIR = CMakeFiles\matrices_mult.dir\Debug
-  TARGET_COMPILE_PDB = CMakeFiles\matrices_mult.dir\Debug\
-  TARGET_PDB = Debug\matrices_mult.pdb
 
 
 # =============================================================================
@@ -107,12 +102,48 @@ build Debug/matrices_mult.exe: CXX_EXECUTABLE_LINKER__matrices_mult_Debug CMakeF
   FLAGS = -g
   LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/debug/lib/libfmtd.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\matrices_mult.dir\Debug
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\ProgramacionParalela\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/Debug/matrices_mult.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/debug/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/04_ejemplo_mpi/build/Debug/matrices_mult.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/debug/bin -OutVariable out"
   PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\matrices_mult.dir\Debug\
   TARGET_FILE = Debug\matrices_mult.exe
   TARGET_IMPLIB = Debug\libmatrices_mult.dll.a
-  TARGET_PDB = Debug\matrices_mult.pdb
+  TARGET_PDB = matrices_mult.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target practica_p_p
+
+
+#############################################
+# Order-only phony target for practica_p_p
+
+build cmake_object_order_depends_target_practica_p_p_DEBUG: phony || .
+
+build CMakeFiles/practica_p_p.dir/Debug/matrices_mult_punto_punto.cpp.obj: CXX_COMPILER__practica_p_p_unscanned_Debug C$:/tools/Proyectos/04_ejemplo_mpi/matrices_mult_punto_punto.cpp || cmake_object_order_depends_target_practica_p_p_DEBUG
+  CONFIG = Debug
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Debug\"
+  DEP_FILE = CMakeFiles\practica_p_p.dir\Debug\matrices_mult_punto_punto.cpp.obj.d
+  FLAGS = -g
+  INCLUDES = -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\practica_p_p.dir\Debug
+  OBJECT_FILE_DIR = CMakeFiles\practica_p_p.dir\Debug
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target practica_p_p
+
+
+#############################################
+# Link the executable Debug\practica_p_p.exe
+
+build Debug/practica_p_p.exe: CXX_EXECUTABLE_LINKER__practica_p_p_Debug CMakeFiles/practica_p_p.dir/Debug/matrices_mult_punto_punto.cpp.obj | C$:/tools/vcpkg/installed/x64-mingw-dynamic/debug/lib/libfmtd.dll.a c$:/oneAPI/mpi/latest/lib/impi.lib
+  CONFIG = Debug
+  FLAGS = -g
+  LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/debug/lib/libfmtd.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\practica_p_p.dir\Debug
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/04_ejemplo_mpi/build/Debug/practica_p_p.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/debug/bin -OutVariable out"
+  PRE_LINK = cd .
+  TARGET_FILE = Debug\practica_p_p.exe
+  TARGET_IMPLIB = Debug\libpractica_p_p.dll.a
+  TARGET_PDB = practica_p_p.exe.dbg
 
 build ejemploMPI.exe$:Debug: phony Debug/ejemploMPI.exe
 
@@ -122,11 +153,15 @@ build matrices_mult.exe$:Debug: phony Debug/matrices_mult.exe
 
 build matrices_mult$:Debug: phony Debug/matrices_mult.exe
 
+build practica_p_p.exe$:Debug: phony Debug/practica_p_p.exe
+
+build practica_p_p$:Debug: phony Debug/practica_p_p.exe
+
 
 #############################################
-# Folder: C:/tools/ProgramacionParalela/04_ejemplo_mpi/build
+# Folder: C:/tools/Proyectos/04_ejemplo_mpi/build
 
-build all$:Debug: phony Debug/ejemploMPI.exe Debug/matrices_mult.exe
+build all$:Debug: phony Debug/ejemploMPI.exe Debug/matrices_mult.exe Debug/practica_p_p.exe
 
 
 #############################################

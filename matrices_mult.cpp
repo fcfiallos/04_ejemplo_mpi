@@ -72,9 +72,9 @@ int main(int argc, char **argv)
     }
     row_per_rank = rows_alloc / nprocs; // 7 o 8
 
-    std::unique_ptr<double[]> A; // los otro no neceitas todas las matrices -> rank 0
-    std::unique_ptr<double[]> b; // rank 0
-    std::unique_ptr<double[]> x = std::make_unique<double[]>(MATRIX_DIM);
+    std::unique_ptr<double[]> A;                                          // los otro no neceitas todas las matrices -> rank 0
+    std::unique_ptr<double[]> b;                                          // rank 0
+    std::unique_ptr<double[]> x = std::make_unique<double[]>(MATRIX_DIM); // este es un vector de copia de ceros
 
     std::unique_ptr<double[]> A_local; // tendra todos los ranks 7*25 siendo su dimension
     std::unique_ptr<double[]> b_local; // en trodos los ranks esta este vector ya que realiza todos los calculos dimension 7
@@ -85,22 +85,22 @@ int main(int argc, char **argv)
     if (rank == 0)
     {
         fmt::println("Dimension: {},row_alloc={}, rows per rank: {}, padding={}", MATRIX_DIM, rows_alloc, row_per_rank, padding);
-    }
-    // inicializar A y B estos estan en rank 0
-    A = std::make_unique<double[]>(rows_alloc * MATRIX_DIM); // por que se debe poner el relleno
 
-    b = std::make_unique<double[]>(rows_alloc); // debe tener 28 con los 3 de relleno
-    for (int i = 0; i < MATRIX_DIM; i++)
-    {
-        for (int j = 0; j < MATRIX_DIM; j++)
+        // inicializar A y B estos estan en rank 0
+        A = std::make_unique<double[]>(rows_alloc * MATRIX_DIM); // por que se debe poner el relleno
+
+        b = std::make_unique<double[]>(rows_alloc); // debe tener 28 con los 3 de relleno
+        for (int i = 0; i < MATRIX_DIM; i++)
         {
-            // no se puede mandar cuarto de fila lo que se hace es enviar 7 filas completas, cunado llegue a b_local va a ser de dimension (7*25) (25*[]) = 7 filas completas
-            // como se pasa del index_j a la posicion de memoria sera fila* 25 *j
-            int index = i * MATRIX_DIM + j;
-            A[index] = i; // la matriz A tiene los elementos iguales a su numero de fila
+            for (int j = 0; j < MATRIX_DIM; j++)
+            {
+                // no se puede mandar cuarto de fila lo que se hace es enviar 7 filas completas, cunado llegue a b_local va a ser de dimension (7*25) (25*[]) = 7 filas completas
+                // como se pasa del index_j a la posicion de memoria sera fila* 25 *j
+                int index = i * MATRIX_DIM + j;
+                A[index] = i; // la matriz A tiene los elementos iguales a su numero de fila
+            }
         }
     }
-
     // vector x
     for (int i = 0; i < MATRIX_DIM; i++)
     {
@@ -122,6 +122,7 @@ int main(int argc, char **argv)
     // MATRIX_DIM numero de elementos 25
     // MPI_DOUBLE tipo de dato
     // quien envia los datos es el rank 0, rank origgen
+
     // el MPI_COMM_WORLD es el comunicador global
     // if (rank ==1)
     // {
@@ -142,10 +143,10 @@ int main(int argc, char **argv)
     // multiplicar la parte local de la matriz A por el vector x A_local * x = b (7elementos)
     // multipplicar_matriz_vector(A_local, x, b_local, row_per_rank, MATRIX_DIM);
     multipplicar_matriz_vector(A_local.get(), x.get(), b_local.get(), row_per_rank, MATRIX_DIM);
-    for (int i = 0; i < row_per_rank; i++)
-    {
-        b_local[i] = rank * 10;
-    }
+    // for (int i = 0; i < row_per_rank; i++)
+    // {
+    //     b_local[i] = rank * 10;
+    // }
     // enviar el resulato parcial al rank 0
     MPI_Gather(b_local.get(), row_per_rank, MPI_DOUBLE, // envio
                b.get(), row_per_rank, MPI_DOUBLE,       // recepcion

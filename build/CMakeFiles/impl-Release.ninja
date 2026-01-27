@@ -43,7 +43,7 @@ include CMakeFiles/common.ninja
 
 build cmake_object_order_depends_target_ejemploMPI_RELEASE: phony || .
 
-build CMakeFiles/ejemploMPI.dir/Release/main.cpp.obj: CXX_COMPILER__ejemploMPI_unscanned_Release C$:/tools/ProgramacionParalela/04_ejemplo_mpi/main.cpp || cmake_object_order_depends_target_ejemploMPI_RELEASE
+build CMakeFiles/ejemploMPI.dir/Release/main.cpp.obj: CXX_COMPILER__ejemploMPI_unscanned_Release C$:/tools/Proyectos/04_ejemplo_mpi/main.cpp || cmake_object_order_depends_target_ejemploMPI_RELEASE
   CONFIG = Release
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
   DEP_FILE = CMakeFiles\ejemploMPI.dir\Release\main.cpp.obj.d
@@ -51,8 +51,6 @@ build CMakeFiles/ejemploMPI.dir/Release/main.cpp.obj: CXX_COMPILER__ejemploMPI_u
   INCLUDES = -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
   OBJECT_DIR = CMakeFiles\ejemploMPI.dir\Release
   OBJECT_FILE_DIR = CMakeFiles\ejemploMPI.dir\Release
-  TARGET_COMPILE_PDB = CMakeFiles\ejemploMPI.dir\Release\
-  TARGET_PDB = Release\ejemploMPI.pdb
 
 
 # =============================================================================
@@ -67,12 +65,11 @@ build Release/ejemploMPI.exe: CXX_EXECUTABLE_LINKER__ejemploMPI_Release CMakeFil
   FLAGS = -O3 -DNDEBUG
   LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\ejemploMPI.dir\Release
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\ProgramacionParalela\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/Release/ejemploMPI.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/04_ejemplo_mpi/build/Release/ejemploMPI.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
   PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\ejemploMPI.dir\Release\
   TARGET_FILE = Release\ejemploMPI.exe
   TARGET_IMPLIB = Release\libejemploMPI.dll.a
-  TARGET_PDB = Release\ejemploMPI.pdb
+  TARGET_PDB = ejemploMPI.exe.dbg
 
 # =============================================================================
 # Object build statements for EXECUTABLE target matrices_mult
@@ -83,7 +80,7 @@ build Release/ejemploMPI.exe: CXX_EXECUTABLE_LINKER__ejemploMPI_Release CMakeFil
 
 build cmake_object_order_depends_target_matrices_mult_RELEASE: phony || .
 
-build CMakeFiles/matrices_mult.dir/Release/matrices_mult.cpp.obj: CXX_COMPILER__matrices_mult_unscanned_Release C$:/tools/ProgramacionParalela/04_ejemplo_mpi/matrices_mult.cpp || cmake_object_order_depends_target_matrices_mult_RELEASE
+build CMakeFiles/matrices_mult.dir/Release/matrices_mult.cpp.obj: CXX_COMPILER__matrices_mult_unscanned_Release C$:/tools/Proyectos/04_ejemplo_mpi/matrices_mult.cpp || cmake_object_order_depends_target_matrices_mult_RELEASE
   CONFIG = Release
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
   DEP_FILE = CMakeFiles\matrices_mult.dir\Release\matrices_mult.cpp.obj.d
@@ -91,8 +88,6 @@ build CMakeFiles/matrices_mult.dir/Release/matrices_mult.cpp.obj: CXX_COMPILER__
   INCLUDES = -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
   OBJECT_DIR = CMakeFiles\matrices_mult.dir\Release
   OBJECT_FILE_DIR = CMakeFiles\matrices_mult.dir\Release
-  TARGET_COMPILE_PDB = CMakeFiles\matrices_mult.dir\Release\
-  TARGET_PDB = Release\matrices_mult.pdb
 
 
 # =============================================================================
@@ -107,12 +102,48 @@ build Release/matrices_mult.exe: CXX_EXECUTABLE_LINKER__matrices_mult_Release CM
   FLAGS = -O3 -DNDEBUG
   LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\matrices_mult.dir\Release
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\ProgramacionParalela\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/Release/matrices_mult.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/04_ejemplo_mpi/build/Release/matrices_mult.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
   PRE_LINK = cd .
-  TARGET_COMPILE_PDB = CMakeFiles\matrices_mult.dir\Release\
   TARGET_FILE = Release\matrices_mult.exe
   TARGET_IMPLIB = Release\libmatrices_mult.dll.a
-  TARGET_PDB = Release\matrices_mult.pdb
+  TARGET_PDB = matrices_mult.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target practica_p_p
+
+
+#############################################
+# Order-only phony target for practica_p_p
+
+build cmake_object_order_depends_target_practica_p_p_RELEASE: phony || .
+
+build CMakeFiles/practica_p_p.dir/Release/matrices_mult_punto_punto.cpp.obj: CXX_COMPILER__practica_p_p_unscanned_Release C$:/tools/Proyectos/04_ejemplo_mpi/matrices_mult_punto_punto.cpp || cmake_object_order_depends_target_practica_p_p_RELEASE
+  CONFIG = Release
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
+  DEP_FILE = CMakeFiles\practica_p_p.dir\Release\matrices_mult_punto_punto.cpp.obj.d
+  FLAGS = -O3 -DNDEBUG
+  INCLUDES = -Ic:/oneAPI/mpi/latest/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\practica_p_p.dir\Release
+  OBJECT_FILE_DIR = CMakeFiles\practica_p_p.dir\Release
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target practica_p_p
+
+
+#############################################
+# Link the executable Release\practica_p_p.exe
+
+build Release/practica_p_p.exe: CXX_EXECUTABLE_LINKER__practica_p_p_Release CMakeFiles/practica_p_p.dir/Release/matrices_mult_punto_punto.cpp.obj | C$:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a c$:/oneAPI/mpi/latest/lib/impi.lib
+  CONFIG = Release
+  FLAGS = -O3 -DNDEBUG
+  LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\practica_p_p.dir\Release
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\04_ejemplo_mpi\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/04_ejemplo_mpi/build/Release/practica_p_p.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  PRE_LINK = cd .
+  TARGET_FILE = Release\practica_p_p.exe
+  TARGET_IMPLIB = Release\libpractica_p_p.dll.a
+  TARGET_PDB = practica_p_p.exe.dbg
 
 build ejemploMPI.exe$:Release: phony Release/ejemploMPI.exe
 
@@ -122,11 +153,15 @@ build matrices_mult.exe$:Release: phony Release/matrices_mult.exe
 
 build matrices_mult$:Release: phony Release/matrices_mult.exe
 
+build practica_p_p.exe$:Release: phony Release/practica_p_p.exe
+
+build practica_p_p$:Release: phony Release/practica_p_p.exe
+
 
 #############################################
-# Folder: C:/tools/ProgramacionParalela/04_ejemplo_mpi/build
+# Folder: C:/tools/Proyectos/04_ejemplo_mpi/build
 
-build all$:Release: phony Release/ejemploMPI.exe Release/matrices_mult.exe
+build all$:Release: phony Release/ejemploMPI.exe Release/matrices_mult.exe Release/practica_p_p.exe
 
 
 #############################################

@@ -1,4 +1,5 @@
-C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/ejemploMPI.dir
-C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/matrices_mult.dir
-C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/edit_cache.dir
-C:/tools/ProgramacionParalela/04_ejemplo_mpi/build/CMakeFiles/rebuild_cache.dir
+C:/tools/Proyectos/04_ejemplo_mpi/build/CMakeFiles/ejemploMPI.dir
+C:/tools/Proyectos/04_ejemplo_mpi/build/CMakeFiles/matrices_mult.dir
+C:/tools/Proyectos/04_ejemplo_mpi/build/CMakeFiles/practica_p_p.dir
+C:/tools/Proyectos/04_ejemplo_mpi/build/CMakeFiles/edit_cache.dir
+C:/tools/Proyectos/04_ejemplo_mpi/build/CMakeFiles/rebuild_cache.dir

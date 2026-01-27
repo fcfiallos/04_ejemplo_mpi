@@ -1,0 +1,202 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ejemploMPI",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ejemploMPI::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ejemploMPI-Debug-62500f4020d985d0e736.json",
+					"name" : "ejemploMPI",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "matrices_mult::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-matrices_mult-Debug-beb072443a5bcd8dbb91.json",
+					"name" : "matrices_mult",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "practica_p_p::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-practica_p_p-Debug-081ea0e5f08e6413afd1.json",
+					"name" : "practica_p_p",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Release-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ejemploMPI",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ejemploMPI::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ejemploMPI-Release-eb576a4a0a634f614df3.json",
+					"name" : "ejemploMPI",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "matrices_mult::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-matrices_mult-Release-8545a33713979fc4aa3e.json",
+					"name" : "matrices_mult",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "practica_p_p::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-practica_p_p-Release-50562ae2da2b54a2d68e.json",
+					"name" : "practica_p_p",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-RelWithDebInfo-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ejemploMPI",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ejemploMPI::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ejemploMPI-RelWithDebInfo-af1390430b12575972c3.json",
+					"name" : "ejemploMPI",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "matrices_mult::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-matrices_mult-RelWithDebInfo-60721c45313a27add325.json",
+					"name" : "matrices_mult",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "practica_p_p::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-practica_p_p-RelWithDebInfo-f29259bb76ef0ae04d6f.json",
+					"name" : "practica_p_p",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/tools/Proyectos/04_ejemplo_mpi/build",
+		"source" : "C:/tools/Proyectos/04_ejemplo_mpi"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

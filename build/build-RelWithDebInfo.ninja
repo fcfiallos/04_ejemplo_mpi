@@ -14,9 +14,13 @@ build matrices_mult: phony RelWithDebInfo/matrices_mult.exe
 
 build matrices_mult.exe: phony RelWithDebInfo/matrices_mult.exe
 
+build practica_p_p: phony RelWithDebInfo/practica_p_p.exe
+
+build practica_p_p.exe: phony RelWithDebInfo/practica_p_p.exe
+
 
 #############################################
-# Folder: C:/tools/ProgramacionParalela/04_ejemplo_mpi/build
+# Folder: C:/tools/Proyectos/04_ejemplo_mpi/build
 
 build all: phony all$:RelWithDebInfo
 

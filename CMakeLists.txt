@@ -24,3 +24,9 @@ add_executable(matrices_mult matrices_mult.cpp)
 target_link_libraries(matrices_mult PRIVATE 
     fmt::fmt
     ${MPI_LIB}/impi.lib) # errores en el .h si no encuentra esa configuracion
+
+add_executable(practica_p_p matrices_mult_punto_punto.cpp)
+
+target_link_libraries(practica_p_p PRIVATE 
+    fmt::fmt
+    ${MPI_LIB}/impi.lib)

@@ -13,9 +13,13 @@ build matrices_mult: phony Debug/matrices_mult.exe
 
 build matrices_mult.exe: phony Debug/matrices_mult.exe
 
+build practica_p_p: phony Debug/practica_p_p.exe
+
+build practica_p_p.exe: phony Debug/practica_p_p.exe
+
 
 #############################################
-# Folder: C:/tools/ProgramacionParalela/04_ejemplo_mpi/build
+# Folder: C:/tools/Proyectos/04_ejemplo_mpi/build
 
 build all: phony all$:Debug
 
